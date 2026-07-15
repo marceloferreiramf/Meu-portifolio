@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-image: url('img/imagem-login.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    padding: 40px 20px;
+    letter-spacing: -0.01em;
+}
+
+.container-dashboard {
+    width: 100%;
+    max-width: 1100px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.topo-painel {
+    background-color: #00b4d8;
+    color: #ffffff;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #0096b4;
+}
+
+.topo-painel h2 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.usuario-logado {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.usuario-logado span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-sair {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.2);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-sair:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.conteudo-painel {
+    display: flex;
+    width: 100%;
+    min-height: 530px;
+}
+
+.secao-cadastro, .secao-lista {
+    flex: 1;
+    padding: 40px;
+}
+
+.secao-cadastro {
+    border-right: 1px solid #eeeeee;
+}
+
+.secao-cadastro h3, .secao-lista h3 {
+    font-size: 18px;
+    color: #222222;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo-duplo {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.campo-duplo .campo {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+label {
+    display: block;
+    color: #555555;
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: #fafafa;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #00b4d8;
+    background-color: #ffffff;
+}
+
+.btn-agendar {
+    width: 100%;
+    padding: 14px;
+    background-color: #00b4d8;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 10px;
+}
+
+.btn-agendar:hover {
+    background-color: #0096b4;
+}
+
+.lista-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-vazio {
+    background-color: #f9fbfb;
+    border: 2px dashed #e0e8e8;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    color: #888888;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.card-compromisso {
+    background-color: #ffffff;
+    border: 1px solid #eef2f4;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s;
+}
+
+.card-compromisso:hover {
+    transform: translateY(-2px);
+}
+
+.card-compromisso h4 {
+    color: #222222;
+    font-size: 15px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.card-compromisso p {
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 4px;
+}
+
+.card-compromisso strong {
+    color: #444444;
+}
+
+.card-compromisso.pendente {
+    border-left: 5px solid #06d6a0;
+    background-color: #f4fbf9;
+}
+
+.card-compromisso.atrasado {
+    border-left: 5px solid #d90429;
+    background-color: #fff0f1;
+}
+
+.card-compromisso.chegando {
+    border-left: 5px solid #ffb703;
+    background-color: #fffbeb;
+}
+
+.card-compromisso.concluido {
+    border-left: 5px solid #b5b5b5;
+    background-color: #f8fafc;
+    opacity: 0.85;
+}
+
+.card-compromisso.concluido h4 {
+    text-decoration: line-through;
+    color: #777777;
+}
+
+.badge-pendente {
+    background-color: #06d6a0;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.badge-atrasado {
+    background-color: #d90429;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.badge-chegando {
+    background-color: #ffb703;
+    color: #333;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.badge-concluido {
+    background-color: #b5b5b5;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.btn-concluir-card, .btn-excluir-card, .btn-historico-card {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-concluir-card:hover, .btn-excluir-card:hover, .btn-historico-card:hover {
+    opacity: 0.85;
+}
+
+.btn-concluir-card {
+    background-color: #06d6a0;
+    color: white;
+    margin-right: 8px;
+}
+
+.btn-excluir-card {
+    background-color: #d90429;
+    color: white;
+}
+
+.btn-historico-card {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+@media (max-width: 850px) {
+    body { padding: 10px; }
+    .conteudo-painel { flex-direction: column; }
+    .secao-cadastro { border-right: none; border-bottom: 1px solid #eeeeee; }
+    .secao-cadastro, .secao-lista { padding: 30px 20px; }
+}

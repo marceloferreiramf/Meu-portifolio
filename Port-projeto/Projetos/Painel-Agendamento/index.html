@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Agendamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-dashboard">
+        <div class="topo-painel">
+            <h2>Painel de Agendamento</h2>
+            <div class="usuario-logado">
+                <span>Bem-vindo, Administrador</span>
+                <a href="../../Login/index.html" class="btn-sair">Sair</a>
+            </div>
+        </div>
+
+        <div class="conteudo-painel">
+            <div class="secao-cadastro">
+                <h3>Novo Agendamento</h3>
+                
+                <form id="form-agendamento">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" placeholder="Digite o nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="sobrenome">Sobrenome</label>
+                        <input type="text" id="sobrenome" placeholder="Digite o sobrenome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="servico">Serviço</label>
+                        <input type="text" id="servico" placeholder="Digite o tipo de serviço" required>
+                    </div>
+
+                    <div class="campo-duplo">
+                        <div class="campo">
+                            <label for="data">Data</label>
+                            <input type="date" id="data" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="hora">Hora</label>
+                            <select id="hora" required>
+                                <option value="" disabled selected>Escolha o horário...</option>
+                                <option value="08:00">08:00</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                                <option value="22:00">22:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-agendar">Confirmar Agendamento</button>
+                </form>
+            </div>
+
+            <div class="secao-lista">
+                <h3>Agendamentos Marcados</h3>
+                <div id="lista-compromissos" class="lista-cards">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
